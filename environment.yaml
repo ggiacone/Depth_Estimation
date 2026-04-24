@@ -1,0 +1,19 @@
+name: cil
+channels:
+  - conda-forge
+  - defaults
+  - pytorch
+dependencies:
+  - python=3.12
+  - numpy
+  - ipykernel
+  - pytorch
+  - torchvision
+  - matplotlib
+  - pip
+  - transformers
+  - requests
+  - tqdm
+
+ 
+
