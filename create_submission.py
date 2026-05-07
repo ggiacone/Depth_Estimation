@@ -11,8 +11,8 @@ def encode_depth(depth: np.ndarray) -> str:
     return encoded
 
 # paths
-pred_dir = Path("/path/to/preds/")   # folder with pred_000000.npy, pred_000001.npy, 
-out_csv = Path("path/to/submission.csv")
+pred_dir = Path("./preds/")   # folder with pred_000000.npy, pred_000001.npy, 
+out_csv = Path("./submission.csv")
 
 
 rows = []
