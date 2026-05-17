@@ -1,8 +1,8 @@
 # CIL_Monocular_Depth_Estimation
 
 ## AI Usage Declaration
-Tool used: [Gemini 3 Pro, GPT 5.5]
-Files affected: [monodepth_NeuralNinjas.ipynb, create_submission.py ]
+Tool used: [Gemini 3 Pro, GPT 5.5]<br>
+Files affected: [monodepth_NeuralNinjas.ipynb, create_submission.py]<br>
 Purpose: [Used for Debug, Submission/Evaluation Setup, Training Loop Optimizations]
 
 
