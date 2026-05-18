@@ -97,6 +97,8 @@ Open `monodepth_NeuralNinjas.ipynb` and run the setup, dataset, model, and selec
 
 Training sections are wrapped in triple-quoted blocks. To train a specific model, uncomment the corresponding block before running it.
 
+During training, the best checkpoint for each model is saved under `weights/`, for example `weights/tinyUNet.pth`, `weights/tinyUNet_dil.pth`, or `weights/tinyDPT.pth`. The final selected checkpoints used for evaluation and submission generation are stored in `weights/final_results/`.
+
 ## Evaluation
 
 The notebook provides `create_all_models()` and `evaluate_all_models(...)` helpers to load final checkpoints and compare models on the held-out test split.
