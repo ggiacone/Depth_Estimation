@@ -72,6 +72,18 @@ The notebook implements and evaluates several architectures:
 
 Final model checkpoints are stored in `weights/final_results/` and are used by the evaluation and inference helper functions in the notebook.
 
+The `create_all_models()` helper returns models in this order:
+
+| Index | Model |
+| ---: | --- |
+| `0` | Tiny U-Net |
+| `1` | Dilated Tiny U-Net |
+| `2` | TinyViT Encoder with CNN Decoder |
+| `3` | TinyDPT |
+| `4` | TinyDPT_Distillation |
+| `5` | Pretrained DPT |
+| `6` | Hybrid ResNet50-TinyDPT |
+
 ## Training
 
 Open `monodepth_NeuralNinjas.ipynb` and run the setup, dataset, model, and selected training cells. The notebook uses:
