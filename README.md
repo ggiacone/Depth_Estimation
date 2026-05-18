@@ -1,12 +1,6 @@
 # CIL Monocular Depth Estimation
 
-## AI Usage Declaration
-
-Tool used: [Gemini 3 Pro, GPT 5.5]<br>
-Files affected: [monodepth_NeuralNinjas.ipynb, create_submission.py]<br>
-Purpose: [Used for Debug, Submission/Evaluation Setup, Training Loop Optimizations]
-
-This repository contains the work for a monocular depth estimation project developed for the ETH Zurich Computational Intelligence Lab (CIL). The goal is to predict a dense depth map from a single RGB image and export predictions in the required Kaggle submission format.
+This repository contains a monocular depth estimation project for ETH Zurich’s Computational Intelligence Lab. It predicts a depth map from a single RGB image and saves the results in the required Kaggle submission format.
 
 The main implementation lives in `monodepth_NeuralNinjas.ipynb`. It includes dataset loading, augmentation, model definitions, training loops, evaluation, inference, and submission creation.
 
@@ -22,8 +16,6 @@ The main implementation lives in `monodepth_NeuralNinjas.ipynb`. It includes dat
 |-- weights/                      # Trained model weights
 `-- preds/                        # Generated prediction .npy files, ignored by git
 ```
-
-The `data/` and `preds/` directories are ignored by git. Place the challenge data locally under `data/` or update the paths in the notebook to match your machine.
 
 ## Environment Setup
 
@@ -48,7 +40,7 @@ jupyter lab
 
 ## Data Layout
 
-The notebook expects the CIL monocular depth dataset to contain paired RGB images and depth files. A typical local layout is:
+The notebook expects the CIL monocular depth dataset to contain paired RGB images and depth files.
 
 ```text
 data/
@@ -85,12 +77,13 @@ Final model checkpoints are stored in `weights/final_results/` and are used by t
 Open `monodepth_NeuralNinjas.ipynb` and run the setup, dataset, model, and selected training cells. The notebook uses:
 
 - Image size: `384`
-- SILog loss for supervised depth training
+- SILog loss
 - AdamW optimizer
 - Cosine annealing learning-rate scheduling
 - Optional mixed precision when supported
 
-Some training cells are wrapped in triple-quoted blocks. Uncomment the desired block before running a specific model training section.
+
+Training sections are wrapped in triple-quoted blocks. To train a specific model, uncomment the corresponding block before running it.
 
 ## Evaluation
 
@@ -129,5 +122,11 @@ The notebook also includes `run_prediction_for_one_model(...)` and `run_predicti
 
 - `split_indices/` stores fixed train, validation, and test splits for reproducible evaluation.
 - `weights/Old/` contains older experimental checkpoints.
-- `submissions/` contains generated CSV submissions from different models.
+- `submissions/` contains final CSV submissions from different models.
 - The pretrained ViT and ResNet models may download weights the first time they are created.
+
+## AI Usage Declaration
+
+Tool used: [Gemini 3 Pro, GPT 5.5]<br>
+Files affected: [monodepth_NeuralNinjas.ipynb, create_submission.py]<br>
+Purpose: [Used for Debug, Submission/Evaluation Setup, Training Loop Optimizations]
