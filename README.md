@@ -2,7 +2,7 @@
 
 This repository contains a monocular depth estimation project for ETH Zurich’s Computational Intelligence Lab. It predicts a depth map from a single RGB image and saves the results in the required Kaggle submission format.
 
-The main code is in `monodepth_NeuralNinjas.ipynb. It includes dataset loading, augmentation, model definitions, training loops, evaluation, inference, and submission creation.
+The main code is in `monodepth_NeuralNinjas.ipynb`. It includes dataset loading, augmentation, model definitions, training loops, evaluation, inference, and submission creation.
 
 ## Repository Structure
 
