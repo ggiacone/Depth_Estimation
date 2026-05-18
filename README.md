@@ -70,7 +70,7 @@ The notebook implements and evaluates several architectures:
 - `Pretrained_DPT` using `google/vit-base-patch16-384`
 - `ResNet50TinyDPT` hybrid model
 
-Final model checkpoints are stored in `weights/final_results/` and are used by the evaluation and inference helper functions in the notebook.
+The final selected checkpoints are stored in `weights/final_results/`. These are the model weights used for the reported evaluation results and for submission generation.
 
 The `create_all_models()` helper returns models in this order:
 
@@ -94,10 +94,9 @@ Open `monodepth_NeuralNinjas.ipynb` and run the setup, dataset, model, and selec
 - Cosine annealing learning-rate scheduling
 - Optional mixed precision when supported
 
-
 Training sections are wrapped in triple-quoted blocks. To train a specific model, uncomment the corresponding block before running it.
 
-During training, the best checkpoint for each model is saved under `weights/`, for example `weights/tinyUNet.pth`, `weights/tinyUNet_dil.pth`, or `weights/tinyDPT.pth`. The final selected checkpoints used for evaluation and submission generation are stored in `weights/final_results/`.
+During training, the best checkpoint for each model is saved under `weights/`, for example `weights/tinyUNet.pth`, `weights/tinyUNet_dil.pth`, or `weights/tinyDPT.pth`. After training, the checkpoints selected for final evaluation were collected in `weights/final_results/`.
 
 ## Evaluation
 
