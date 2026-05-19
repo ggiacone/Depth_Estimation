@@ -40,7 +40,7 @@ jupyter lab
 
 ## Data Layout
 
-The notebook expects the CIL monocular depth dataset to contain paired RGB images and depth files.
+The notebook expects the CIL monocular depth dataset to contain paired RGB images and depth files for training. The training folder is split into 80% training, 10% validation, and the remaining 10% held-out evaluation/test split. The split is created with seed `42` and saved in `split_indices/` for reproducible reuse.
 
 ```text
 data/
@@ -50,6 +50,8 @@ data/
 `-- test/
     `-- *_rgb.png
 ```
+
+No separate mask file is required. `SimpleDepthDataset` creates the `mask` tensor from the depth map with `depth > 0`, so invalid or missing depth pixels are ignored by the loss and evaluation. For Kaggle test images, `is_test=True` creates zero-filled placeholder `depth` and `mask` tensors because no ground-truth depth is available.
 
 In `monodepth_NeuralNinjas.ipynb`, update these paths before running training or inference:
 
@@ -72,7 +74,7 @@ The notebook implements and evaluates several architectures:
 
 The final selected checkpoints are stored in `weights/final_results/`. These are the model weights used for the reported evaluation results and for submission generation.
 
-The `create_all_models()` helper returns models in this order:
+The `create_all_models()` helper returns a list containing all final model entries. Use the list index to select a specific model; the indices map to models as follows:
 
 | Index | Model |
 | ---: | --- |
