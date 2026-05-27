@@ -1,2 +1,9 @@
+# Cache and checkpoints
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Project Data and Predictions
 data/
 preds/
