@@ -14,7 +14,7 @@ dependencies:
   - pillow
   - tqdm
   - requests
-  - transformers
+  - transformers=5.8.1
   - ipykernel
   - jupyterlab
   - ipywidgets

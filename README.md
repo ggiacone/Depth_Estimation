@@ -114,7 +114,7 @@ Example results stored in the notebook include:
 | TinyDPT | 0.821655 |
 | TinyDPT with Distillation | 0.732564 |
 | Pretrained DPT | 0.252764 |
-| Hybrid ResNet50-TinyDPT | 0.291899 |
+| Hybrid ResNet50-TinyDPT |  0.273424 |
 
 ## Creating Submissions
 
