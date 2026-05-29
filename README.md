@@ -84,7 +84,7 @@ The `create_all_models()` helper returns a list containing all final model entri
 | `3` | TinyDPT |
 | `4` | TinyDPT_Distillation |
 | `5` | Pretrained DPT |
-| `6` | Hybrid ResNet50-TinyDPT |
+| `6` | ResNet50-TinyDPT Hybrid  |
 
 ## Training
 
@@ -144,4 +144,4 @@ The notebook also includes `run_prediction_for_one_model(...)` and `run_predicti
 
 Tool used: [Gemini 3 Pro, GPT 5.5]<br>
 Files affected: [monodepth_NeuralNinjas.ipynb, create_submission.py]<br>
-Purpose: [Used for Debug, Submission/Evaluation Setup, Training Loop Optimizations]
+Purpose: [Used for Debug, Submission/Evaluation Setup, Training Loop Setup and Optimizations]
